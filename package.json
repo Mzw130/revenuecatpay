@@ -1,0 +1,30 @@
+{
+  "name": "@clipai/react-native-revenuecat",
+  "version": "1.0.0",
+  "description": "Reusable RevenueCat IAP integration for React Native / Expo — config-driven, zero hardcoded values, works across projects",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "keywords": [
+    "revenuecat",
+    "react-native",
+    "expo",
+    "iap",
+    "in-app-purchase",
+    "subscription",
+    "purchases"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react-native": ">=0.70.0",
+    "react-native-purchases": ">=8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native-purchases": {
+      "optional": false
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Exclude templates from the published package
+templates/
+# Dev files
+tsconfig.json
+.npmignore
+# Source maps aren't needed for RN (Metro handles it)
+src/**/*.map
